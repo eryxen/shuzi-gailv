@@ -1,11 +1,28 @@
 {
-  "lastUpdated": "2026-12-19T17:36:05.790Z",
+  "lastUpdated": "2026-12-20T17:41:45.948Z",
   "jackpots": {
     "magnum": {},
     "damacai": {},
     "toto": {}
   },
   "draws": [
+    {
+      "date": "2026-12-20",
+      "dateDisplay": "2026年12月20日 (日)",
+      "operators": {
+        "magnum": {
+          "name": "万能 Magnum 4D",
+          "drawNo": "",
+          "first": "0000",
+          "second": "0000",
+          "third": "0000",
+          "special": [],
+          "consolation": []
+        },
+        "damacai": null,
+        "toto": null
+      }
+    },
     {
       "date": "2026-12-19",
       "dateDisplay": "2026年12月19日 (六)",
@@ -145,23 +162,6 @@
     {
       "date": "2026-11-29",
       "dateDisplay": "2026年11月29日 (日)",
-      "operators": {
-        "magnum": {
-          "name": "万能 Magnum 4D",
-          "drawNo": "",
-          "first": "0000",
-          "second": "0000",
-          "third": "0000",
-          "special": [],
-          "consolation": []
-        },
-        "damacai": null,
-        "toto": null
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "dateDisplay": "2026年11月28日 (六)",
       "operators": {
         "magnum": {
           "name": "万能 Magnum 4D",
